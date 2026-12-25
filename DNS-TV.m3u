@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://disk.yandex.ru/i/ij_vUKByTwa0tw" group-title="Точка ремонта",🔧Партнеры / Реклама ⭐Точка ремонта - 89003300954⭐
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Bastard-cell/DNS-TV/refs/heads/main/IMG_20260815_150241.png" group-title="Точка ремонта",🔧Партнеры / Реклама ⭐Точка ремонта - 89003300954⭐
 https://example.com/placeholder.m3u8
 #EXTINF:-1 tvg-id="2x2.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/2x2_TV_Logo.svg/1920px-2x2_TV_Logo.svg.png" group-title="Entertainment",2x2 (576p)
 http://176.118.197.101/2x2/index.m3u8
